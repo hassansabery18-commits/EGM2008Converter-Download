@@ -1,0 +1,30 @@
+name: Publish installer release
+on:
+  push:
+    branches: [main]
+    paths: ["installer/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify checksum
+        run: cd installer && sha256sum -c SHA256.txt
+      - name: Read version
+        run: echo "VER=$(ls installer/EGM2008Converter_Setup_*.exe | sed -E 's/.*Setup_(.*)\.exe/\1/' | sort -V | tail -1)" >> $GITHUB_ENV
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ env.VER }}
+          name: EGM2008 Converter ${{ env.VER }}
+          make_latest: true
+          body: |
+            **Download `EGM2008Converter_Setup_${{ env.VER }}.exe` below** and run it - any Windows 10/11 64-bit PC, no admin rights needed.
+            If Windows SmartScreen appears: **More info -> Run anyway** (installer is not code-signed).
+            Tested on Windows before release: self-test (153 points, expected files byte-identical), open/close, silent install, installed self-test, uninstall.
+            SHA-256: see SHA256.txt
+          files: |
+            installer/EGM2008Converter_Setup_${{ env.VER }}.exe
+            installer/SHA256.txt

@@ -5,7 +5,7 @@ on the 21 Riyadh Municipality control points (Table 4.2, WGS 84 / UTM zone 38N),
 and exports Civil 3D point files.
 
 ## Download
-**[Download EGM2008Converter_Setup_1.1.0.exe](https://github.com/hassansabery18-commits/EGM2008Converter-Download/releases/latest)**
+**[Download EGM2008Converter_Setup_1.1.0.exe](https://github.com/hassansabery18-commits/EGM2008Converter-Download/releases/latest/download/EGM2008Converter_Setup_1.1.0.exe)**
 (see *Assets* on the release page)
 
 ## Install (any Windows 10 / 11, 64-bit)
