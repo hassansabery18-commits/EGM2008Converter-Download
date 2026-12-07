@@ -5,11 +5,11 @@ on the 21 Riyadh Municipality control points (Table 4.2, WGS 84 / UTM zone 38N),
 and exports Civil 3D point files.
 
 ## Download
-**[Download EGM2008Converter_Setup_1.1.0.exe](https://github.com/hassansabery18-commits/EGM2008Converter-Download/releases/latest/download/EGM2008Converter_Setup_1.1.0.exe)**
+**[Download EGM2008Converter_Setup_1.2.0.exe](https://github.com/hassansabery18-commits/EGM2008Converter-Download/releases/latest/download/EGM2008Converter_Setup_1.2.0.exe)**
 (see *Assets* on the release page)
 
 ## Install (any Windows 10 / 11, 64-bit)
-1. Run `EGM2008Converter_Setup_1.1.0.exe` - no administrator rights needed.
+1. Run `EGM2008Converter_Setup_1.2.0.exe` - no administrator rights needed.
 2. If Windows SmartScreen appears: **More info -> Run anyway** (the installer is not code-signed).
 3. Start **EGM2008 Converter** from the desktop shortcut.
 
@@ -18,6 +18,7 @@ and exports Civil 3D point files.
 - Export formats: PENZD, PNEZD, PENZ, PNEZ, ENZ, NEZ - comma / space / tab delimited
 - IDW (P = 2, K = 4 by default), exact match to control points, OK / WARNING / ERROR status per point
 - Full IDW audit per point, quality control (control data verification, cross-validation, independent check points)
+- **LandXML conversion**: Civil 3D surfaces (TIN points), breaklines, COGO points and 3D feature lines, each vertex corrected by IDW
 - Excel report export
 
 Every installer is tested automatically on Windows before release (self-test of 153 points with byte-identical

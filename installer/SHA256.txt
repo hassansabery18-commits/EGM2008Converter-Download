@@ -1,1 +1,1 @@
-6d545fa8fb01bda040c4a0adeed782582c1f6d85f26a515583cabd3a8a3c1fab  EGM2008Converter_Setup_1.1.0.exe
+7f73bf3973809ab42c222103e83e81e62abd4e79aa7024529421f50497f2e94f  EGM2008Converter_Setup_1.2.0.exe
