@@ -14,17 +14,22 @@ jobs:
       - name: Verify checksum
         run: cd installer && sha256sum -c SHA256.txt
       - name: Read version
-        run: echo "VER=$(ls installer/EGM2008Converter_Setup_*.exe | sed -E 's/.*Setup_(.*)\.exe/\1/' | sort -V | tail -1)" >> $GITHUB_ENV
+        run: |
+          echo "VER=$(ls installer/EGM2008Converter_Setup_*.exe | sed -E 's/.*Setup_(.*)\.exe/\1/' | sort -V | tail -1)" >> $GITHUB_ENV
+          echo "S2X=$(ls installer/Surf2XML_Civil3D_Setup_*.exe | sed -E 's/.*Setup_(.*)\.exe/\1/' | sort -V | tail -1)" >> $GITHUB_ENV
       - uses: softprops/action-gh-release@v2
         with:
-          tag_name: v${{ env.VER }}
-          name: EGM2008 Converter ${{ env.VER }}
+          tag_name: v${{ env.VER }}-s2x${{ env.S2X }}
+          name: EGM2008 Converter ${{ env.VER }} + Surf2XML ${{ env.S2X }} for Civil 3D
           make_latest: true
           body: |
-            **Download `EGM2008Converter_Setup_${{ env.VER }}.exe` below** and run it - any Windows 10/11 64-bit PC, no admin rights needed.
+            **Surf2XML for Civil 3D 2018-2027:** `Surf2XML_Civil3D_Setup_${{ env.S2X }}.exe` - exports every surface in a DWG to its own LandXML (rename before export). One click, no admin rights. Restart Civil 3D, type SURF2XML.
+
+            **EGM2008 Converter:** `EGM2008Converter_Setup_${{ env.VER }}.exe` and run it - any Windows 10/11 64-bit PC, no admin rights needed.
             If Windows SmartScreen appears: **More info -> Run anyway** (installer is not code-signed).
             Tested on Windows before release: self-test (153 points, expected files byte-identical), open/close, silent install, installed self-test, uninstall.
             SHA-256: see SHA256.txt
           files: |
             installer/EGM2008Converter_Setup_${{ env.VER }}.exe
+            installer/Surf2XML_Civil3D_Setup_${{ env.S2X }}.exe
             installer/SHA256.txt
