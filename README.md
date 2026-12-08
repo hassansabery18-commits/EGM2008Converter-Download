@@ -11,8 +11,9 @@ and exports Civil 3D point files.
 ## Surf2XML for Civil 3D (2018 - 2027)
 Civil 3D plugin: exports **every TIN surface in a DWG (or all open DWGs) to its own LandXML file**, with renaming
 (edit each name, or a template such as `{DWG}_{SURFACE}`). Optionally opens the exported files in EGM2008 Converter.
+**New in 1.2.0: Convert Surfaces to EGM2008** - converts many surfaces at once inside Civil 3D into new surfaces named `<name>_EGM2008` (same triangulation, every vertex corrected by IDW, originals unchanged).
 
-**[Download Surf2XML_Civil3D_Setup_1.1.0.exe](https://github.com/hassansabery18-commits/EGM2008Converter-Download/releases/latest/download/Surf2XML_Civil3D_Setup_1.1.0.exe)**
+**[Download Surf2XML_Civil3D_Setup_1.2.0.exe](https://github.com/hassansabery18-commits/EGM2008Converter-Download/releases/latest/download/Surf2XML_Civil3D_Setup_1.2.0.exe)**
 
 1. Close Civil 3D, run the installer (one click, no administrator rights).
 2. Start Civil 3D: use the **Surf2XML** ribbon tab (Export Surfaces to LandXML, EGM2008 Converter, Help), or type **SURF2XML** / **S2X**. If asked, choose *Always Load*.
