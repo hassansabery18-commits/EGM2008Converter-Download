@@ -1,2 +1,2 @@
 dce7aedfc9ad5db0de2dc5f54fe83923d5ceda352d0b3d2c6693e51623391a4d  EGM2008Converter_Setup_1.4.0.exe
-f46eb9d11841ce8ebd84cbdcdc57c948b46680437327fcb106001e4a596db7f4  Surf2XML_Civil3D_Setup_1.0.0.exe
+ad976370578fb0a136ea3b620192b0dc2d9a753876bb891ef03b59ed18c63531  Surf2XML_Civil3D_Setup_1.1.0.exe
