@@ -8,6 +8,20 @@ and exports Civil 3D point files.
 **[Download EGM2008Converter_Setup_1.4.0.exe](https://github.com/hassansabery18-commits/EGM2008Converter-Download/releases/latest/download/EGM2008Converter_Setup_1.4.0.exe)**
 (see *Assets* on the release page)
 
+## NEW: EGM2008 Converter Pro 2.0.0 - Jeddah MSL 1969 to EGM2008
+Converts survey elevations from the local **Jeddah MSL 1969** datum to **EGM2008** orthometric heights, calibrated on paired
+benchmarks (IDW with configurable power / neighbours / radius, or nearest benchmark). 9-page app: Dashboard, Import Files
+(multi CSV / XML / LandXML, folders, drag & drop), Control Points Manager (auto-match BM 001 = BM 1, manual match, target
+EGM2008 column selection - never assumed), Coordinate System Settings (PROJ, offline), Transformation Settings, Process Files,
+Validation & Accuracy Report (leave-one-out, RMSE, residual chart), Export Results (PENZD / PNEZD / Extended CSV / XML / XLSX /
+PDF), Project History (audit trail).
+
+**[Download EGM2008ConverterPro_Setup_2.0.0.exe](https://github.com/hassansabery18-commits/EGM2008Converter-Download/releases/latest/download/EGM2008ConverterPro_Setup_2.0.0.exe)** -
+**[User manual (PDF)](https://github.com/hassansabery18-commits/EGM2008Converter-Download/releases/latest/download/User_Manual_EGM2008_Converter_Pro.pdf)**
+
+One step: double-click the Setup and press Install - any Windows 10 / 11 64-bit PC, no administrator rights, no Python, no
+internet, no activation. If SmartScreen appears: **More info -> Run anyway**. Installs alongside EGM2008 Converter 1.x.
+
 ## Surf2XML for Civil 3D (2018 - 2027)
 Civil 3D plugin: exports **every TIN surface in a DWG (or all open DWGs) to its own LandXML file**, with renaming
 (edit each name, or a template such as `{DWG}_{SURFACE}`). Optionally opens the exported files in EGM2008 Converter.

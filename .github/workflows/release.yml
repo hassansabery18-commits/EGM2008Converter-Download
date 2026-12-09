@@ -17,12 +17,16 @@ jobs:
         run: |
           echo "VER=$(ls installer/EGM2008Converter_Setup_*.exe | sed -E 's/.*Setup_(.*)\.exe/\1/' | sort -V | tail -1)" >> $GITHUB_ENV
           echo "S2X=$(ls installer/Surf2XML_Civil3D_Setup_*.exe | sed -E 's/.*Setup_(.*)\.exe/\1/' | sort -V | tail -1)" >> $GITHUB_ENV
+          echo "PRO=$(ls installer/EGM2008ConverterPro_Setup_*.exe | sed -E 's/.*Setup_(.*)\.exe/\1/' | sort -V | tail -1)" >> $GITHUB_ENV
       - uses: softprops/action-gh-release@v2
         with:
-          tag_name: v${{ env.VER }}-s2x${{ env.S2X }}
-          name: EGM2008 Converter ${{ env.VER }} + Surf2XML ${{ env.S2X }} for Civil 3D
+          tag_name: v${{ env.VER }}-s2x${{ env.S2X }}-pro${{ env.PRO }}
+          name: EGM2008 Converter Pro ${{ env.PRO }} + EGM2008 Converter ${{ env.VER }} + Surf2XML ${{ env.S2X }}
           make_latest: true
           body: |
+            **NEW - EGM2008 Converter Pro ${{ env.PRO }}:** `EGM2008ConverterPro_Setup_${{ env.PRO }}.exe` - Jeddah MSL 1969 -> EGM2008, benchmark-calibrated IDW / nearest correction, 9-page app, multi CSV/XML/LandXML, LOO validation, Excel + PDF report. One-step install on any Windows 10/11 64-bit PC (no admin, no Python, no internet). Installs alongside the 1.x converter. Manual: `User_Manual_EGM2008_Converter_Pro.pdf`.
+            Tested on Windows before release: unit tests, built-EXE self-test on the 9 NMDC benchmarks, GUI smoke test, silent install, installed self-test + smoke, uninstall.
+
             **Surf2XML for Civil 3D 2018-2027:** `Surf2XML_Civil3D_Setup_${{ env.S2X }}.exe` - exports every surface in a DWG to its own LandXML (rename before export). One click, no admin rights. Restart Civil 3D, type SURF2XML.
 
             **EGM2008 Converter:** `EGM2008Converter_Setup_${{ env.VER }}.exe` and run it - any Windows 10/11 64-bit PC, no admin rights needed.
@@ -32,4 +36,6 @@ jobs:
           files: |
             installer/EGM2008Converter_Setup_${{ env.VER }}.exe
             installer/Surf2XML_Civil3D_Setup_${{ env.S2X }}.exe
+            installer/EGM2008ConverterPro_Setup_${{ env.PRO }}.exe
+            installer/User_Manual_EGM2008_Converter_Pro.pdf
             installer/SHA256.txt
