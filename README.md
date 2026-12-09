@@ -8,15 +8,17 @@ and exports Civil 3D point files.
 **[Download EGM2008Converter_Setup_1.4.0.exe](https://github.com/hassansabery18-commits/EGM2008Converter-Download/releases/latest/download/EGM2008Converter_Setup_1.4.0.exe)**
 (see *Assets* on the release page)
 
-## NEW: EGM2008 Converter Pro 2.0.0 - Jeddah MSL 1969 to EGM2008
+## NEW: EGM2008 Converter Pro 2.1.0 - Jeddah MSL 1969 to EGM2008 (E, N, Z)
 Converts survey elevations from the local **Jeddah MSL 1969** datum to **EGM2008** orthometric heights, calibrated on paired
-benchmarks (IDW with configurable power / neighbours / radius, or nearest benchmark). 9-page app: Dashboard, Import Files
+benchmarks (IDW with configurable power / neighbours / radius, or nearest benchmark).
+**New in 2.1.0: E, N and Z corrected together in one run** - Easting/Northing are corrected to the EGM2008 benchmark
+coordinates with a 2D Helmert fitted on the same benchmarks (also: constant shift, IDW, or OFF for Z only). 9-page app: Dashboard, Import Files
 (multi CSV / XML / LandXML, folders, drag & drop), Control Points Manager (auto-match BM 001 = BM 1, manual match, target
 EGM2008 column selection - never assumed), Coordinate System Settings (PROJ, offline), Transformation Settings, Process Files,
 Validation & Accuracy Report (leave-one-out, RMSE, residual chart), Export Results (PENZD / PNEZD / Extended CSV / XML / XLSX /
 PDF), Project History (audit trail).
 
-**[Download EGM2008ConverterPro_Setup_2.0.0.exe](https://github.com/hassansabery18-commits/EGM2008Converter-Download/releases/latest/download/EGM2008ConverterPro_Setup_2.0.0.exe)** -
+**[Download EGM2008ConverterPro_Setup_2.1.0.exe](https://github.com/hassansabery18-commits/EGM2008Converter-Download/releases/latest/download/EGM2008ConverterPro_Setup_2.1.0.exe)** -
 **[User manual (PDF)](https://github.com/hassansabery18-commits/EGM2008Converter-Download/releases/latest/download/User_Manual_EGM2008_Converter_Pro.pdf)**
 
 One step: double-click the Setup and press Install - any Windows 10 / 11 64-bit PC, no administrator rights, no Python, no
