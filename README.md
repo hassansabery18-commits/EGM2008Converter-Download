@@ -8,16 +8,17 @@ and exports Civil 3D point files.
 **[Download EGM2008Converter_Setup_1.4.0.exe](https://github.com/hassansabery18-commits/EGM2008Converter-Download/releases/latest/download/EGM2008Converter_Setup_1.4.0.exe)**
 (see *Assets* on the release page)
 
-## NEW: LOCAL to EGM2008 Converter 3.0.1 - multi-file DXF / XML (E, N, Z)
+## NEW: LOCAL to EGM2008 Converter 3.0.2 - multi-file DXF / XML (E, N, Z)
 Converts **DXF and XML / LandXML files** (many at once, both formats in one run) from **LOCAL** coordinates
 (WGS84 / UTM 38N, Jeddah MSL 1969) to the **EGM2008 control coordinates**: Easting, Northing and Elevation corrected
 together - 2D Helmert (E,N) + vertical plane (Z) + fit to control, calibrated on 11 paired benchmarks (BM03, BM04,
-BM 001-009 NMDC). The 11 benchmarks reproduce the EGM2008 table exactly; leave-one-out accuracy 0.012 m H / 0.019 m Z.
+BM 001-009 NMDC). Inside the network the 11 benchmarks reproduce the EGM2008 table exactly; areas outside the
+control points get the average dE / dN / dZ of the benchmarks (smooth 250 m transition); leave-one-out accuracy 0.012 m H / 0.019 m Z.
 DXF: points, lines, arcs, polylines, 3D polylines, blocks + attributes, text / mtext, hatches, dimensions, wipeouts...
 layers and structure kept; elevation labels updated. Permanent control-point database with lock, profiles and backups.
 Outputs keep their names with `_EGM2008`; Excel / CSV conversion report + processing report.
 
-**[Download LocalToEGM2008_Setup_3.0.1.exe](https://github.com/hassansabery18-commits/EGM2008Converter-Download/releases/latest/download/LocalToEGM2008_Setup_3.0.1.exe)** -
+**[Download LocalToEGM2008_Setup_3.0.2.exe](https://github.com/hassansabery18-commits/EGM2008Converter-Download/releases/latest/download/LocalToEGM2008_Setup_3.0.2.exe)** -
 **[User manual (PDF)](https://github.com/hassansabery18-commits/EGM2008Converter-Download/releases/latest/download/User_Manual_LOCAL_to_EGM2008.pdf)** -
 **[Sample input + output](https://github.com/hassansabery18-commits/EGM2008Converter-Download/releases/latest/download/Sample_Input_and_Output.zip)**
 
