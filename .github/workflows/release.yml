@@ -17,13 +17,17 @@ jobs:
         run: |
           echo "VER=$(ls installer/EGM2008Converter_Setup_*.exe | sed -E 's/.*Setup_(.*)\.exe/\1/' | sort -V | tail -1)" >> $GITHUB_ENV
           echo "S2X=$(ls installer/Surf2XML_Civil3D_Setup_*.exe | sed -E 's/.*Setup_(.*)\.exe/\1/' | sort -V | tail -1)" >> $GITHUB_ENV
+          echo "L2E=$(ls installer/LocalToEGM2008_Setup_*.exe | sed -E 's/.*Setup_(.*)\.exe/\1/' | sort -V | tail -1)" >> $GITHUB_ENV
           echo "PRO=$(ls installer/EGM2008ConverterPro_Setup_*.exe | sed -E 's/.*Setup_(.*)\.exe/\1/' | sort -V | tail -1)" >> $GITHUB_ENV
       - uses: softprops/action-gh-release@v2
         with:
-          tag_name: v${{ env.VER }}-s2x${{ env.S2X }}-pro${{ env.PRO }}
-          name: EGM2008 Converter Pro ${{ env.PRO }} + EGM2008 Converter ${{ env.VER }} + Surf2XML ${{ env.S2X }}
+          tag_name: v${{ env.VER }}-s2x${{ env.S2X }}-pro${{ env.PRO }}-l2e${{ env.L2E }}
+          name: LOCAL to EGM2008 Converter ${{ env.L2E }} + EGM2008 Converter Pro ${{ env.PRO }} + EGM2008 Converter ${{ env.VER }} + Surf2XML ${{ env.S2X }}
           make_latest: true
           body: |
+            **NEW - LOCAL to EGM2008 Converter ${{ env.L2E }}:** `LocalToEGM2008_Setup_${{ env.L2E }}.exe` - multi-file DXF / XML / LandXML from LOCAL (WGS84 UTM 38N, Jeddah MSL 1969) to EGM2008, E, N and Z corrected together on the 11 NMDC benchmarks (Helmert + vertical plane + fit to control). Permanent control-point database, QC, Excel / CSV reports. Manual: `User_Manual_LOCAL_to_EGM2008.pdf`; samples: `Sample_Input_and_Output.zip`.
+            Tested on Windows before release: acceptance tests, built-EXE self-test, GUI walkthrough, silent install, installed self-test, restart persistence, uninstall.
+
             **NEW - EGM2008 Converter Pro ${{ env.PRO }}:** `EGM2008ConverterPro_Setup_${{ env.PRO }}.exe` - Jeddah MSL 1969 -> EGM2008, benchmark-calibrated IDW / nearest correction, 9-page app, multi CSV/XML/LandXML, LOO validation, Excel + PDF report. One-step install on any Windows 10/11 64-bit PC (no admin, no Python, no internet). Installs alongside the 1.x converter. Manual: `User_Manual_EGM2008_Converter_Pro.pdf`.
             Tested on Windows before release: unit tests, built-EXE self-test on the 9 NMDC benchmarks, GUI smoke test, silent install, installed self-test + smoke, uninstall.
 
@@ -38,4 +42,7 @@ jobs:
             installer/Surf2XML_Civil3D_Setup_${{ env.S2X }}.exe
             installer/EGM2008ConverterPro_Setup_${{ env.PRO }}.exe
             installer/User_Manual_EGM2008_Converter_Pro.pdf
+            installer/LocalToEGM2008_Setup_${{ env.L2E }}.exe
+            installer/User_Manual_LOCAL_to_EGM2008.pdf
+            installer/Sample_Input_and_Output.zip
             installer/SHA256.txt
