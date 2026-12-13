@@ -8,7 +8,7 @@ and exports Civil 3D point files.
 **[Download EGM2008Converter_Setup_1.4.0.exe](https://github.com/hassansabery18-commits/EGM2008Converter-Download/releases/latest/download/EGM2008Converter_Setup_1.4.0.exe)**
 (see *Assets* on the release page)
 
-## NEW: LOCAL to EGM2008 Converter 3.4.2 - multi-file DXF / XML (E, N, Z)
+## NEW: LOCAL to EGM2008 Converter 3.5.0 - multi-file DXF / XML (E, N, Z)
 Converts **DXF and XML / LandXML files** (many at once, both formats in one run) from **LOCAL** coordinates
 (WGS84 / UTM 38N, Jeddah MSL 1969) to the **EGM2008 control coordinates**: Easting, Northing and Elevation corrected
 together - 2D Helmert (E,N) + vertical plane (Z) + fit to control, calibrated on 11 paired benchmarks (BM03, BM04,
@@ -23,7 +23,7 @@ network and the boundaries stay exactly as in the input (surface elevMin / elevM
 **Output format = input format**: DXF and XML are edited in place, only the coordinate values change (same lines,
 line endings, layers, blocks; LandXML surfaces keep the same points, Faces and triangle network). Outputs keep their names with `_EGM2008`; Excel / CSV conversion report + processing report.
 
-**[Download LocalToEGM2008_Setup_3.4.2.exe](https://github.com/hassansabery18-commits/EGM2008Converter-Download/releases/latest/download/LocalToEGM2008_Setup_3.4.2.exe)** -
+**[Download LocalToEGM2008_Setup_3.5.0.exe](https://github.com/hassansabery18-commits/EGM2008Converter-Download/releases/latest/download/LocalToEGM2008_Setup_3.5.0.exe)** -
 **[User manual (PDF)](https://github.com/hassansabery18-commits/EGM2008Converter-Download/releases/latest/download/User_Manual_LOCAL_to_EGM2008.pdf)** -
 **[Sample input + output](https://github.com/hassansabery18-commits/EGM2008Converter-Download/releases/latest/download/Sample_Input_and_Output.zip)**
 
